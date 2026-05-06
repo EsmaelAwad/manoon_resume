@@ -1,0 +1,445 @@
+{
+  "en": {
+    "nav": {
+      "name": "Menna Hassona",
+      "about": "About",
+      "certificates": "Certificates",
+      "experience": "Experience",
+      "contact": "Contact"
+    },
+    "hero": {
+      "greeting": "Hello, I'm",
+      "name": "Menna Hassona",
+      "title": "Psychological Consultant & Trainer",
+      "aboutHeading": "About Me",
+      "aboutText": "I am a psychological consultant and trainer with specialized training in cognitive behavioral therapy, special education, addiction treatment, speech therapy, and family counseling. My work is built on empathy, practical clinical experience, and a sincere commitment to supporting individuals and families on their path toward well-being.",
+      "journeyHeading": "My Journey",
+      "journeyText": "I have completed intensive diplomas and practical training programs at leading Egyptian institutions — including Ain Shams University, Tanta University, Al Horia Hospital, and ZD Care Center. My training spans behavior modification, learning disabilities, speech therapy, addiction treatment, clinical psychotherapy, and family counseling, equipping me with a broad and hands-on therapeutic skill set.",
+      "downloadCV": "Download CV"
+    },
+    "certificates": {
+      "heading": "Certificates & Training",
+      "subheading": "A curated collection of my professional certifications and specialized training programs."
+    },
+    "experience": {
+      "heading": "Professional Experience",
+      "subheading": "A journey through my career milestones and academic contributions.",
+      "downloadResume": "Download Full Resume"
+    },
+    "footer": {
+      "tagline": "Dedicated to your mental well-being.",
+      "rights": "All rights reserved."
+    },
+    "modal": {
+      "close": "Close",
+      "issuer": "Issuing Body",
+      "date": "Date Issued",
+      "description": "Description"
+    }
+  },
+  "ar": {
+    "nav": {
+      "name": "منه حسونه",
+      "about": "عن",
+      "certificates": "الشهادات",
+      "experience": "الخبرة",
+      "contact": "تواصل"
+    },
+    "hero": {
+      "greeting": "أهلاً، أنا",
+      "name": "منه حسونه",
+      "title": "مستشارة نفسية ومدربة متخصصة",
+      "aboutHeading": "عن نفسي",
+      "aboutText": "أنا مستشارة نفسية ومدربة متخصصة تتمتع بتدريب عملي في العلاج المعرفي السلوكي، والتربية الخاصة، وعلاج الإدمان، والتخاطب، والإرشاد الأسري والزواجي. يقوم عملي على التعاطف والخبرة الإكلينيكية العملية والالتزام الصادق بدعم الأفراد والأسر في رحلتهم نحو الصحة النفسية.",
+      "journeyHeading": "رحلتي",
+      "journeyText": "أتممت دبلومات مكثفة وبرامج تدريب عملي في مؤسسات مصرية رائدة، منها جامعة عين شمس، وجامعة طنطا، ومستشفى الحرية، ومركز زد كير. يمتد تدريبي ليشمل تعديل السلوك، وصعوبات التعلم، والتخاطب، وعلاج الإدمان، والعلاج النفسي الإكلينيكي، والإرشاد الأسري — مما أكسبني مجموعة واسعة وعملية من المهارات العلاجية.",
+      "downloadCV": "تحميل السيرة الذاتية"
+    },
+    "certificates": {
+      "heading": "الشهادات والتدريب",
+      "subheading": "مجموعة مختارة من شهاداتي المهنية وبرامج التدريب المتخصصة."
+    },
+    "experience": {
+      "heading": "الخبرة المهنية",
+      "subheading": "رحلة عبر محطات مسيرتي المهنية وإسهاماتي الأكاديمية.",
+      "downloadResume": "تحميل السيرة الكاملة"
+    },
+    "footer": {
+      "tagline": "مكرّسة لصحتك النفسية.",
+      "rights": "جميع الحقوق محفوظة."
+    },
+    "modal": {
+      "close": "إغلاق",
+      "issuer": "جهة الإصدار",
+      "date": "تاريخ الإصدار",
+      "description": "الوصف"
+    }
+  },
+  "certificates": [
+    {
+      "id": 1,
+      "title_en": "Cognitive Behavioral Therapy (CBT) Training Diploma",
+      "title_ar": "دبلوم التدريب في العلاج المعرفي السلوكي",
+      "date": "2025-01-11",
+      "issuer_en": "Middle Giza Teachers Syndicate & Applied Foundation for Training",
+      "issuer_ar": "نقابة معلمي وسط الجيزة والمؤسسة التطبيقية للتدريب والتأهيل",
+      "description_en": "Completed the CBT training program (180 practical hours) from the Psychology Science Diploma, achieving an Excellent grade.",
+      "description_ar": "أتمت البرنامج التدريبي في العلاج المعرفي السلوكي (180 ساعة عملية) ضمن دبلوم العلوم النفسية بتقدير ممتاز.",
+      "image": "/resources/pictures/IMG_E0123.jpg"
+    },
+    {
+      "id": 2,
+      "title_en": "Specialized Psychodrama — Personality Disorders",
+      "title_ar": "سيكودراما المتخصص — استخدامها مع اضطرابات الشخصية",
+      "date": "2025-06-28",
+      "issuer_en": "Applied Foundation for Training & Rehabilitation (APPLIED)",
+      "issuer_ar": "المؤسسة التطبيقية للتدريب والتأهيل (APPLIED)",
+      "description_en": "Practical training attendance certificate in specialized psychodrama and its application with personality disorders (30 training and simulation hours).",
+      "description_ar": "شهادة حضور برنامج التدريب العملي لسيكودراما المتخصص واستخدامها مع اضطرابات الشخصية (30 ساعة تدريب ومحاكاة).",
+      "image": "/resources/pictures/IMG_E0124.jpg"
+    },
+    {
+      "id": 3,
+      "title_en": "Professional Experience Certificate — Clinical Psychology",
+      "title_ar": "شهادة خبرة مهنية في الأخصائية النفسية",
+      "date": "2025-07-03",
+      "issuer_en": "Ministry of Justice — Real Estate Registry and Documentation Authority",
+      "issuer_ar": "وزارة العدل — مصلحة الشهر العقاري والتوثيق",
+      "description_en": "Official legal experience certificate confirming over one year of professional counseling practice at Applied Foundation for Training, managing sessions and providing psychological support to clients and families.",
+      "description_ar": "شهادة خبرة قانونية رسمية تثبت ممارسة العمل الإرشادي لأكثر من عام في المؤسسة التطبيقية للتدريب، وإدارة الجلسات وتقديم الدعم النفسي للمراجعين وأسرهم.",
+      "image": "/resources/pictures/IMG_E0125.jpg"
+    },
+    {
+      "id": 4,
+      "title_en": "Family and Marital Counseling",
+      "title_ar": "الإرشاد الأسري والزواجي",
+      "date": "2025-02-22",
+      "issuer_en": "Ain Shams University — Faculty of Arts, Psychological Services Unit",
+      "issuer_ar": "جامعة عين شمس، كلية الآداب، وحدة الخدمة النفسية",
+      "description_en": "Online training course in family and marital counseling (20 training hours), organized by the Psychological Services Unit at Ain Shams University.",
+      "description_ar": "دورة تدريبية أونلاين في الإرشاد الأسري والزواجي (20 ساعة تدريبية)، نظّمتها وحدة الخدمة النفسية بكلية الآداب جامعة عين شمس.",
+      "image": "/resources/pictures/IMG_E0126.jpg"
+    },
+    {
+      "id": 5,
+      "title_en": "Specialist in Managing Addictive Behaviors",
+      "title_ar": "إعداد أخصائي للتعامل مع السلوكيات الإدمانية",
+      "date": "2025-08-13",
+      "issuer_en": "Tanta University — Faculty of Specific Education, Public Service Centre",
+      "issuer_ar": "جامعة طنطا، كلية التربية النوعية، مركز الخدمة العامة",
+      "description_en": "Professional training program qualifying as a specialist for handling addictive behaviors (180 training hours), completed in July 2025 with a Very Good grade.",
+      "description_ar": "برنامج تدريبي مهني لإعداد أخصائي للتعامل مع السلوكيات الإدمانية (180 ساعة تدريبية)، مكتمل يوليو 2025 بتقدير جيد جداً.",
+      "image": "/resources/pictures/IMG_E0127.jpg"
+    },
+    {
+      "id": 6,
+      "title_en": "Psychological Tests and Measurements",
+      "title_ar": "الاختبارات والمقاييس النفسية",
+      "date": "2025-05-15",
+      "issuer_en": "Tanta University — Faculty of Specific Education, Public Service Centre",
+      "issuer_ar": "جامعة طنطا، كلية التربية النوعية، مركز الخدمة العامة",
+      "description_en": "Training program in psychological tests and measurements (24 training hours), completed May 2025 with an Excellent grade.",
+      "description_ar": "برنامج تدريبي في الاختبارات والمقاييس النفسية (24 ساعة تدريبية)، مكتمل مايو 2025 بتقدير ممتاز.",
+      "image": "/resources/pictures/IMG_E0128.jpg"
+    },
+    {
+      "id": 7,
+      "title_en": "Psychology Sciences Diploma — Psychotherapist & Addiction Specialist",
+      "title_ar": "دبلوم علوم النفسية — إعداد معالج نفسي وإدمان",
+      "date": "2024-12-30",
+      "issuer_en": "ZD Care Center for Psychiatry and Addiction Treatment",
+      "issuer_ar": "مركز زد كير للطب النفسي وعلاج الإدمان",
+      "description_en": "Comprehensive 500-hour practical training diploma in psychology sciences, qualifying as a psychotherapist and addiction treatment specialist. Completed with an Excellent grade.",
+      "description_ar": "دبلوم تدريب عملي شامل (500 ساعة) في علوم النفسية لإعداد معالج نفسي ومتخصص علاج الإدمان. أُنجز بتقدير امتياز.",
+      "image": "/resources/pictures/IMG_E0129.jpg"
+    },
+    {
+      "id": 8,
+      "title_en": "Introduction to Speech Therapy",
+      "title_ar": "مقدمة في التخاطب",
+      "date": "2021-11-18",
+      "issuer_en": "Helwan University — Faculty of Social Work, Social Treatment & Family Consultations Centre",
+      "issuer_ar": "جامعة حلوان، كلية الخدمة الاجتماعية، مركز العلاج الاجتماعي والاستشارات الأسرية",
+      "description_en": "Completed the introductory training course in speech therapy with a high-efficiency rating, organized by the Social Treatment and Family Consultations Centre at Helwan University.",
+      "description_ar": "أتمت الدورة التدريبية التمهيدية في التخاطب بكفاءة عالية، نظّمها مركز العلاج الاجتماعي والاستشارات الأسرية بجامعة حلوان.",
+      "image": "/resources/pictures/IMG_E0130.jpg"
+    },
+    {
+      "id": 9,
+      "title_en": "Practical Training — Special Education & Speech Therapy at Al Horia Hospital",
+      "title_ar": "شهادة تدريب عملي وخبرة — التربية الخاصة والتخاطب بمستشفى الحرية",
+      "date": "2023-05-30",
+      "issuer_en": "Al Horia Hospital & Itqan Centre for Speech and Special Education",
+      "issuer_ar": "مستشفى الحرية ومركز إتقان للتخاطب والتربية الخاصة",
+      "description_en": "Practical training and experience certificate in special education and speech therapy at Al Horia Hospital, spanning over a year of hands-on clinical work (December 2021 – May 2023).",
+      "description_ar": "شهادة تدريب عملي وخبرة في مجال التربية الخاصة والتخاطب بمستشفى الحرية لمدة تزيد على عام من العمل الإكلينيكي الميداني (ديسمبر 2021 – مايو 2023).",
+      "image": "/resources/pictures/IMG_E0131.jpg"
+    },
+    {
+      "id": 10,
+      "title_en": "Appreciation Certificate — FREEDOM Drugs and HIV Programme",
+      "title_ar": "شهادة تقدير — برنامج فريدم لمكافحة المخدرات",
+      "date": "2024-01-01",
+      "issuer_en": "Al Horia Foundation for Psychiatry & Addiction Treatment, Helwan University — FREEDOM Programme",
+      "issuer_ar": "مؤسسة الحرية للطب النفسي وعلاج الإدمان، جامعة حلوان — برنامج FREEDOM",
+      "description_en": "Certificate of appreciation for dedication and outstanding commitment during the full training year 2023/2024 at Al Horia Foundation under the FREEDOM Drugs and HIV Programme.",
+      "description_ar": "شهادة تقدير على الاجتهاد والالتزام المتميز خلال العام التدريبي الكامل 2023/2024 بمؤسسة الحرية ضمن برنامج FREEDOM لمكافحة المخدرات.",
+      "image": "/resources/pictures/IMG_E0132.jpg"
+    },
+    {
+      "id": 11,
+      "title_en": "Training Diploma in Speech Therapy — Ataa Foundation",
+      "title_ar": "الدبلوم التدريبية في التخاطب — مؤسسة عطاء",
+      "date": "2022-12-31",
+      "issuer_en": "Ataa Foundation for Rehabilitation, Training & Development + Cairo Human Resources Development Centre",
+      "issuer_ar": "مؤسسة عطاء للتأهيل والتدريب والتنمية ومركز القاهرة لتنمية الموارد البشرية",
+      "description_en": "Completed the training diploma in speech therapy (300 training hours) in collaboration with Cairo's Human Resources Development Centre.",
+      "description_ar": "أتمت الدبلوم التدريبية في التخاطب (300 ساعة تدريبية) بالتعاون مع مركز القاهرة لتنمية الموارد البشرية.",
+      "image": "/resources/pictures/IMG_E0133.jpg"
+    },
+    {
+      "id": 12,
+      "title_en": "Training Diploma in Behavior Modification — Itqan & Egyptian Ideas Bank",
+      "title_ar": "دبلوم تعديل السلوك — إتقان وبنك الأفكار المصري",
+      "date": "2023-03-15",
+      "issuer_en": "Itqan Centre for Speech, Special Education & Training + Egyptian Ideas Bank Association",
+      "issuer_ar": "مركز إتقان للتخاطب والتربية الخاصة والتدريب وجمعية بنك الأفكار المصري",
+      "description_en": "Training diploma in behavior modification (300 accredited hours) in collaboration with the Egyptian Ideas Bank Association. Completed with an Excellent grade.",
+      "description_ar": "دبلوم تعديل السلوك التدريبي (300 ساعة معتمدة) بالتعاون مع جمعية بنك الأفكار المصري. أُنجز بتقدير امتياز.",
+      "image": "/resources/pictures/IMG_E0134.jpg"
+    },
+    {
+      "id": 13,
+      "title_en": "Speech Therapy Diploma — Cairo Education Directorate",
+      "title_ar": "دبلوم التخاطب — مديرية التربية والتعليم بالقاهرة",
+      "date": "2022-12-31",
+      "issuer_en": "Cairo Centre for Human Resources Development + Cairo Education & Training Directorate",
+      "issuer_ar": "مركز القاهرة لتنمية الموارد البشرية وإدارة التدريب بمديرية التربية والتعليم بالقاهرة",
+      "description_en": "300-hour speech therapy diploma jointly accredited by Cairo's Human Resources Development Centre and the Cairo Education Directorate Training Department.",
+      "description_ar": "دبلوم التخاطب (300 ساعة) معتمد مشتركاً من مركز القاهرة لتنمية الموارد البشرية وإدارة التدريب بمديرية التربية والتعليم بالقاهرة.",
+      "image": "/resources/pictures/IMG_E0135.jpg"
+    },
+    {
+      "id": 14,
+      "title_en": "Professional Diploma in Learning Disabilities (ABQST)",
+      "title_ar": "الدبلوم المهني في صعوبات التعلم (ABQST)",
+      "date": "2023-03-25",
+      "issuer_en": "American Board for Quality, Science & Technology (ABQST) + Itqan Centre",
+      "issuer_ar": "المجلس الأمريكي للجودة والعلوم والتكنولوجيا (ABQST) ومركز إتقان",
+      "description_en": "Internationally accredited professional diploma in learning disabilities (300 hours), authenticated by the International Cultural Office (ICO), Auth No. 2326787. Completed with an Excellent grade.",
+      "description_ar": "دبلوم مهني معتمد دولياً في صعوبات التعلم (300 ساعة)، مصدَّق من المكتب الثقافي الدولي (ICO) برقم توثيق 2326787. بتقدير ممتاز.",
+      "image": "/resources/pictures/IMG_E0136.jpg"
+    },
+    {
+      "id": 15,
+      "title_en": "Short Cultural Course in Strategic Studies & National Security",
+      "title_ar": "الدورة الثقافية القصيرة في الدراسات الاستراتيجية والأمن القومي",
+      "date": "2023-09-20",
+      "issuer_en": "Military Academy for Higher Strategic Studies — Egyptian Ministry of Defence",
+      "issuer_ar": "الأكاديمية العسكرية للدراسات العليا والإستراتيجية — وزارة الدفاع",
+      "description_en": "Course No. 72 in strategic studies and national security at the National Defence College (4 days, September 2023), organized through the National Council for Training and Education.",
+      "description_ar": "الدورة رقم 72 في الدراسات الاستراتيجية والأمن القومي بكلية الدفاع الوطني (4 أيام، سبتمبر 2023)، نُظِّمت عبر المجلس الوطني للتدريب والتعليم.",
+      "image": "/resources/pictures/IMG_E0137.jpg"
+    },
+    {
+      "id": 16,
+      "title_en": "National Council for Training & Education — Attendance Confirmation",
+      "title_ar": "إفادة المجلس الوطني للتدريب والتعليم — حضور دورة الأكاديمية العسكرية",
+      "date": "2023-09-20",
+      "issuer_en": "National Council for Training and Education",
+      "issuer_ar": "المجلس الوطني للتدريب والتعليم",
+      "description_en": "Official attendance confirmation from the National Council for Training and Education for the Military Academy strategic studies program (4 days, September 17–20, 2023).",
+      "description_ar": "إفادة رسمية من المجلس الوطني للتدريب والتعليم بحضور برنامج الأكاديمية العسكرية للدراسات الاستراتيجية (4 أيام، 17–20 سبتمبر 2023).",
+      "image": "/resources/pictures/IMG_E0138.jpg"
+    },
+    {
+      "id": 17,
+      "title_en": "Appreciation Certificate — Anti-Drug Programme",
+      "title_ar": "شهادة شكر وتقدير — برنامج أنت أقوى من المخدرات",
+      "date": "2020-12-31",
+      "issuer_en": "Fund for Combating and Treating Addiction and Drug Abuse",
+      "issuer_ar": "صندوق مكافحة وعلاج الإدمان والتعاطي",
+      "description_en": "Certificate of appreciation for outstanding participation in implementing the fund's anti-drug programs ('You are stronger than drugs') throughout 2020.",
+      "description_ar": "شهادة شكر وتقدير على المشاركة المتميزة في تنفيذ برامج الصندوق لمكافحة المخدرات «أنت أقوى من المخدرات» طوال عام 2020.",
+      "image": "/resources/pictures/IMG_E0139.jpg"
+    },
+    {
+      "id": 18,
+      "title_en": "Training Diploma in Skills Development — Itqan & Egyptian Ideas Bank",
+      "title_ar": "دبلوم تنمية المهارات — إتقان وبنك الأفكار المصري",
+      "date": "2022-12-15",
+      "issuer_en": "Itqan Centre for Speech, Special Education & Training + Egyptian Ideas Bank Association",
+      "issuer_ar": "مركز إتقان للتخاطب والتربية الخاصة والتدريب وجمعية بنك الأفكار المصري",
+      "description_en": "Training diploma in skills development (300 accredited hours). Completed July–December 2022 with an Excellent grade.",
+      "description_ar": "دبلوم تنمية المهارات التدريبي (300 ساعة معتمدة). أُنجز يوليو–ديسمبر 2022 بتقدير امتياز.",
+      "image": "/resources/pictures/IMG_E0140.jpg"
+    },
+    {
+      "id": 19,
+      "title_en": "Behavior Modification Diploma — Itqan & Perfection Academy",
+      "title_ar": "دبلوم تعديل السلوك — إتقان وPerfection Academy",
+      "date": "2023-01-10",
+      "issuer_en": "Itqan Centre for Speech & Special Education + Perfection Academy",
+      "issuer_ar": "مركز إتقان للتخاطب والتربية الخاصة وPerfection Academy",
+      "description_en": "300-hour accredited diploma in behavior modification. Completed July 2022 – January 2023 with an Excellent grade.",
+      "description_ar": "دبلوم معتمد في تعديل السلوك (300 ساعة). أُنجز يوليو 2022 – يناير 2023 بتقدير امتياز.",
+      "image": "/resources/pictures/IMG_E0141.jpg"
+    },
+    {
+      "id": 20,
+      "title_en": "Practical Training — Special Education & Speech Therapy at Itqan Centre",
+      "title_ar": "شهادة تدريب عملي وخبرة — التربية الخاصة والتخاطب بمركز إتقان",
+      "date": "2023-06-30",
+      "issuer_en": "Itqan Centre for Speech, Special Education & Training + Perfection Academy",
+      "issuer_ar": "مركز إتقان للتخاطب والتربية الخاصة والتدريب وPerfection Academy",
+      "description_en": "Practical training and experience certificate covering special education and speech therapy practice at Itqan Centre (January 2022 – June 2023).",
+      "description_ar": "شهادة تدريب عملي وخبرة في مجال التربية الخاصة والتخاطب بمركز إتقان (يناير 2022 – يونيو 2023).",
+      "image": "/resources/pictures/IMG_E0142.jpg"
+    },
+    {
+      "id": 21,
+      "title_en": "Learning Disabilities Diploma — Itqan & Perfection Academy",
+      "title_ar": "دبلوم صعوبات التعلم — إتقان وPerfection Academy",
+      "date": "2023-06-25",
+      "issuer_en": "Itqan Centre for Speech & Special Education + Perfection Academy",
+      "issuer_ar": "مركز إتقان للتخاطب والتربية الخاصة وPerfection Academy",
+      "description_en": "300-hour accredited diploma in learning disabilities. Completed November 2022 – June 2023 with an Excellent grade.",
+      "description_ar": "دبلوم معتمد في صعوبات التعلم (300 ساعة). أُنجز نوفمبر 2022 – يونيو 2023 بتقدير امتياز.",
+      "image": "/resources/pictures/IMG_E0143.jpg"
+    },
+    {
+      "id": 22,
+      "title_en": "ADHD (Hyperactivity) Training Course",
+      "title_ar": "دورة تدريبية في فرط الحركة وتشتت الانتباه (ADHD)",
+      "date": "2022-11-15",
+      "issuer_en": "Itqan Centre for Speech & Special Education + Perfection Academy",
+      "issuer_ar": "مركز إتقان للتخاطب والتربية الخاصة وPerfection Academy",
+      "description_en": "50-hour accredited training course in ADHD. Completed September–November 2022 with an Excellent grade.",
+      "description_ar": "دورة تدريبية معتمدة (50 ساعة) في اضطراب فرط الحركة وتشتت الانتباه. أُنجزت سبتمبر–نوفمبر 2022 بتقدير امتياز.",
+      "image": "/resources/pictures/IMG_E0144.jpg"
+    },
+    {
+      "id": 23,
+      "title_en": "Sensory Integration Training Course",
+      "title_ar": "دورة تدريبية في التكامل الحسي",
+      "date": "2023-05-15",
+      "issuer_en": "Itqan Centre for Speech & Special Education + Perfection Academy",
+      "issuer_ar": "مركز إتقان للتخاطب والتربية الخاصة وPerfection Academy",
+      "description_en": "50-hour accredited training course in sensory integration. Completed March–May 2023 with an Excellent grade.",
+      "description_ar": "دورة تدريبية معتمدة (50 ساعة) في التكامل الحسي. أُنجزت مارس–مايو 2023 بتقدير امتياز.",
+      "image": "/resources/pictures/IMG_E0145.jpg"
+    },
+    {
+      "id": 24,
+      "title_en": "Skills Development Diploma — Itqan & Perfection Academy",
+      "title_ar": "دبلوم تنمية المهارات — إتقان وPerfection Academy",
+      "date": "2022-12-15",
+      "issuer_en": "Itqan Centre for Speech & Special Education + Perfection Academy",
+      "issuer_ar": "مركز إتقان للتخاطب والتربية الخاصة وPerfection Academy",
+      "description_en": "300-hour accredited diploma in skills development. Completed July–December 2022 with an Excellent grade.",
+      "description_ar": "دبلوم معتمد في تنمية المهارات (300 ساعة). أُنجز يوليو–ديسمبر 2022 بتقدير امتياز.",
+      "image": "/resources/pictures/IMG_E0146.jpg"
+    },
+    {
+      "id": 25,
+      "title_en": "Speech Therapy Diploma — Itqan & Perfection Academy",
+      "title_ar": "دبلوم التخاطب — إتقان وPerfection Academy",
+      "date": "2022-12-31",
+      "issuer_en": "Itqan Centre for Speech & Special Education + Perfection Academy",
+      "issuer_ar": "مركز إتقان للتخاطب والتربية الخاصة وPerfection Academy",
+      "description_en": "300-hour accredited diploma in speech therapy. Completed June–December 2022 with an Excellent grade.",
+      "description_ar": "دبلوم معتمد في التخاطب (300 ساعة). أُنجز يونيو–ديسمبر 2022 بتقدير امتياز.",
+      "image": "/resources/pictures/IMG_E0147.jpg"
+    },
+    {
+      "id": 26,
+      "title_en": "Autism Spectrum Training Course",
+      "title_ar": "دورة تدريبية في اضطراب طيف التوحد",
+      "date": "2022-09-15",
+      "issuer_en": "Itqan Centre for Speech & Special Education + Perfection Academy",
+      "issuer_ar": "مركز إتقان للتخاطب والتربية الخاصة وPerfection Academy",
+      "description_en": "100-hour accredited training course in autism spectrum disorder. Completed July–September 2022 with an Excellent grade.",
+      "description_ar": "دورة تدريبية معتمدة (100 ساعة) في اضطراب طيف التوحد. أُنجزت يوليو–سبتمبر 2022 بتقدير امتياز.",
+      "image": "/resources/pictures/IMG_E0148.jpg"
+    },
+    {
+      "id": 27,
+      "title_en": "Hearing Impairment Training Course",
+      "title_ar": "دورة تدريبية في الإعاقة السمعية",
+      "date": "2023-04-15",
+      "issuer_en": "Itqan Centre for Speech & Special Education + Perfection Academy",
+      "issuer_ar": "مركز إتقان للتخاطب والتربية الخاصة وPerfection Academy",
+      "description_en": "50-hour accredited training course in hearing impairment. Completed February–April 2023 with an Excellent grade.",
+      "description_ar": "دورة تدريبية معتمدة (50 ساعة) في الإعاقة السمعية. أُنجزت فبراير–أبريل 2023 بتقدير امتياز.",
+      "image": "/resources/pictures/IMG_E0149.jpg"
+    }
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "role_en": "Psychology Sciences & Psychotherapy Trainee",
+      "role_ar": "متدربة في العلوم النفسية والمعالجة النفسية وعلاج الإدمان",
+      "org_en": "ZD Care Center for Psychiatry & Addiction Treatment",
+      "org_ar": "مركز زد كير للطب النفسي وعلاج الإدمان",
+      "period": "Jan 2024 – Dec 2025",
+      "period_ar": "يناير ٢٠٢٤ – ديسمبر ٢٠٢٥",
+      "description_en": "Intensive practical training in psychology sciences, addiction treatment, and psychotherapy. Completed the 500-hour Psychology Sciences Diploma qualifying as a psychotherapist and addiction treatment specialist.",
+      "description_ar": "تدريب عملي مكثف في العلوم النفسية وعلاج الإدمان والمعالجة النفسية. أتمّت دبلوم العلوم النفسية (500 ساعة) لإعداد المعالج النفسي ومتخصص علاج الإدمان."
+    },
+    {
+      "id": 2,
+      "role_en": "Family & Marital Counseling — Practical Training",
+      "role_ar": "تدريب عملي في الإرشاد الأسري والزواجي",
+      "org_en": "Ain Shams University — Faculty of Arts, Psychological Services Unit",
+      "org_ar": "جامعة عين شمس، كلية الآداب، وحدة الخدمة النفسية",
+      "period": "21 – 23 Feb 2025",
+      "period_ar": "٢١ – ٢٣ فبراير ٢٠٢٥",
+      "description_en": "Completed 20 hours of practical training in family and marital counseling, covering core counseling techniques, communication strategies, and conflict resolution for couples and families.",
+      "description_ar": "أتمّت 20 ساعة تدريبية عملية في الإرشاد الأسري والزواجي، تناولت أساليب الإرشاد الأساسية واستراتيجيات التواصل وحل النزاعات للأزواج والأسر."
+    },
+    {
+      "id": 3,
+      "role_en": "Integrated Sciences Diploma — Clinical Psychotherapy",
+      "role_ar": "دبلوم العلوم المتكاملة في العلاج النفسي الإكلينيكي",
+      "org_en": "Tanta University — Faculty of Specific Education, Public Service Centre",
+      "org_ar": "جامعة طنطا، كلية التربية النوعية، مركز الخدمة العامة",
+      "period": "May 2024 – May 2025",
+      "period_ar": "مايو ٢٠٢٤ – مايو ٢٠٢٥",
+      "description_en": "One-year accredited diploma in integrated psychology sciences focusing on clinical psychotherapy and behavioral intervention, alongside a specialist program in managing addictive behaviors (180 hours, Very Good grade).",
+      "description_ar": "دبلوم سنوي معتمد في العلوم النفسية المتكاملة بالتركيز على العلاج النفسي الإكلينيكي والتدخل السلوكي، إلى جانب برنامج تخصصي لإعداد أخصائي التعامل مع السلوكيات الإدمانية (180 ساعة، تقدير جيد جداً)."
+    },
+    {
+      "id": 4,
+      "role_en": "Clinical Intern — Psychiatry & Addiction Treatment",
+      "role_ar": "متدربة إكلينيكية — الطب النفسي وعلاج الإدمان",
+      "org_en": "Al Horia Hospital — Psychiatry & Addiction (FREEDOM Programme, Helwan University)",
+      "org_ar": "مستشفى الحرية — الطب النفسي وعلاج الإدمان (برنامج FREEDOM، جامعة حلوان)",
+      "period": "Dec 2023 – May 2024",
+      "period_ar": "ديسمبر ٢٠٢٣ – مايو ٢٠٢٤",
+      "description_en": "Six months of hands-on clinical internship in psychiatry and addiction treatment at Al Horia Hospital under the FREEDOM Drugs & HIV Programme (Helwan University). Received an appreciation certificate for outstanding dedication throughout the training year 2023/2024.",
+      "description_ar": "ستة أشهر من التدريب الإكلينيكي الميداني في الطب النفسي وعلاج الإدمان بمستشفى الحرية ضمن برنامج FREEDOM لمكافحة المخدرات (جامعة حلوان). حصلت على شهادة تقدير على الاجتهاد المتميز طوال العام التدريبي 2023/2024."
+    },
+    {
+      "id": 5,
+      "role_en": "Strategic Studies & National Security Course",
+      "role_ar": "دورة الدراسات الاستراتيجية والأمن القومي",
+      "org_en": "Military Academy for Higher Strategic Studies — Egyptian Ministry of Defence",
+      "org_ar": "الأكاديمية العسكرية للدراسات العليا والإستراتيجية — وزارة الدفاع",
+      "period": "17 – 20 Sep 2023",
+      "period_ar": "١٧ – ٢٠ سبتمبر ٢٠٢٣",
+      "description_en": "Course No. 72 in strategic studies and national security at the National Defence College (4 days), organized by the National Council for Training and Education.",
+      "description_ar": "الدورة رقم 72 في الدراسات الاستراتيجية والأمن القومي بكلية الدفاع الوطني (4 أيام)، نُظِّمت بالتعاون مع المجلس الوطني للتدريب والتعليم."
+    },
+    {
+      "id": 6,
+      "role_en": "Special Education Diploma & Practical Training",
+      "role_ar": "دبلوم التربية الخاصة والتدريب العملي",
+      "org_en": "Ain Shams University & Affiliated Training Centres (Itqan, Perfection Academy)",
+      "org_ar": "جامعة عين شمس ومراكز التدريب المنتسبة (إتقان، Perfection Academy)",
+      "period": "Jan 2022 – Mar 2023",
+      "period_ar": "يناير ٢٠٢٢ – مارس ٢٠٢٣",
+      "description_en": "Completed a comprehensive special education diploma and practical training program covering behavior modification, skills development, learning disabilities, speech therapy, hearing impairment, autism spectrum, and ADHD — totalling over 1,000 accredited training hours.",
+      "description_ar": "أتمّت دبلوم التربية الخاصة الشامل وبرنامج التدريب العملي في تعديل السلوك، وتنمية المهارات، وصعوبات التعلم، والتخاطب، والإعاقة السمعية، وطيف التوحد، وفرط الحركة — بإجمالي يتجاوز 1000 ساعة تدريبية معتمدة."
+    }
+  ]
+}

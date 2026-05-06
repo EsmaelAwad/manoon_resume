@@ -1,0 +1,24 @@
+{
+  "social": [
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/in/menna-hassona",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/dr.menna.hassona",
+      "icon": "instagram"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:dr.menna.hassona@email.com",
+      "icon": "email"
+    },
+    {
+      "name": "WhatsApp",
+      "url": "https://wa.me/201234567890",
+      "icon": "whatsapp"
+    }
+  ]
+}
